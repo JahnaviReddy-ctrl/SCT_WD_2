@@ -1,0 +1,125 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: white;
+  overflow-x: hidden;
+}
+
+/* 🔝 Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+}
+
+.navbar h2 {
+  margin: 0;
+  font-size: 1.5rem;
+}
+
+.settings-icon {
+  width: 24px;
+  height: 24px;
+  cursor: pointer;
+}
+
+/* 💕 Flirty lines section */
+.intro {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.app-title {
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin: 10px 0;
+}
+
+.tagline {
+  font-style: italic;
+  color: #dcdcdc;
+  margin-bottom: 10px;
+}
+
+.flirty {
+  font-size: 1rem;
+  color: #ffe3ec;
+  margin-bottom: 30px;
+}
+
+/* ⏱️ Stopwatch */
+.glass-container {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(15px);
+  border-radius: 20px;
+  padding: 30px;
+  text-align: center;
+  margin: auto;
+  width: 95%;
+  max-width: 500px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+}
+
+#display {
+  font-size: 2.8rem;
+  font-weight: bold;
+  margin: 15px 0;
+}
+
+.buttons {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 20px 0;
+}
+
+button {
+  padding: 10px 20px;
+  background: rgba(255, 255, 255, 0.25);
+  border: none;
+  border-radius: 10px;
+  color: #fff;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+button:hover {
+  background: rgba(255, 255, 255, 0.4);
+  transform: scale(1.05);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+th, td {
+  padding: 8px;
+  border-bottom: 1px solid rgba(255,255,255,0.3);
+  font-size: 0.95rem;
+}
+
+/* 📞 Contact Us */
+.contact-section {
+  background-color: #1b1b2f;
+  text-align: center;
+  padding: 40px 20px;
+  margin-top: 50px;
+}
+
+.contact-section h2 {
+  font-size: 1.8rem;
+  margin-bottom: 15px;
+}
+
+.contact-section p {
+  margin: 5px 0;
+  font-size: 1rem;
+}
